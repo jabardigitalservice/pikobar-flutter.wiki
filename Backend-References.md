@@ -6,3 +6,52 @@ Pikobar menggunakan [Firebase](https://firebase.google.com/) sebagai backend. La
 - [Firebase Remote Config](https://firebase.google.com/docs/remote-config) untuk menyimpan parameter dinamis seperti daftar URL eksternal.
 - [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) untuk layanan push notification.
 - [Google Analytics](https://firebase.google.com/docs/analytics) untuk analytics, yang dapat diakses melalui Firebase console.
+
+# Firebase Cloud Firestore
+
+[Referensi Utama Data Model pada Cloud Firestore](https://firebase.google.com/docs/firestore/data-model)
+
+Cloud Firestore merupakan NoSQL database, yang terdiri dari beberapa **collection**. Setiap collection dapat terdiri dari beberapa **document**. Setiap document terdiri dari kumpulan pasangan **field-value** dengan tipe data tertentu. Setiap document juga dapat terdiri dari **subcollection**, dengan behavior yang sama dengan collection.
+
+
+## Contoh Struktur Database pada Cloud Firestore (Dilihat dari Firebase Console)
+
+![firestore-structure](https://user-images.githubusercontent.com/4391973/77337525-9657a800-6d5b-11ea-9dcb-db20c6e24f95.png)
+
+## Representasi Struktur Database dalam JSON
+```json
+[
+  {
+    "news": [
+      {
+        "UBd46Y2KWxdGSeR8Mwh2": {
+          "is_push": true,
+          "published_at": 1584939600,
+          "title": "News Title",
+          "views": 5,
+          "comments": [
+            {
+              "Gkephcan3001iu7mGnSS": {
+                "text": "Sample comment"
+              }
+            },
+            {
+              "ne2yC7kNICSnQqrvFUAF": {
+                "text": "Sample comment 2"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "omzaaz901FZB1n7JXCf1": {
+          "is_push": false,
+          "published_at": 1584993600,
+          "title": "News Title 2",
+          "views": 0
+        }
+      }
+    ]
+  }
+]
+```
