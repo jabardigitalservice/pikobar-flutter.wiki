@@ -46,13 +46,13 @@ Banner yang ditampilkan di Beranda.
 
 | Field Name | Type        | Decsription  |
 | ---------- |:-----------:| ------------ |
-| action_url | null,string | URL eksternal yang akan dibuka saat banner di-tap |
-| sequence   | number      | Urutan sideshow banner, dimulai dari angka 1 |
+| action_url | string|null | URL eksternal yang akan dibuka saat banner di-tap |
+| sequence   | number      | Urutan slideshow banner, dimulai dari angka 1 |
 | title      | string      | Judul atau deskripsi banner |
 | url        | string      | URL gambar untuk banner |
 
 ## `broadcasts`
-Berisi daftar pesan yang ada pada menu Pesan
+Berisi daftar pesan yang ada pada menu Pesan.
 
 | Field Name | Type        | Decsription  |
 | ---------- |:-----------:| ------------ |
@@ -62,7 +62,82 @@ Berisi daftar pesan yang ada pada menu Pesan
 | title             | string    | Judul pesan |
 
 ## `emergency_numbers`
+Daftar fasilitas kesehatan (faskes) rujukan di Jawa Barat.
+
+| Field Name | Type        | Decsription  |
+| ---------- |:-----------:| ------------ |
+| address    | string      | Alamat faskes |
+| city       | string      | Kabupaten/kota domisili faskes |
+| name       | string      | Nama faskes |
+| phones     | string[ ]   | Daftar nomor telepon faskes menggunakan format internasional (prefix +62) |
+| web        | string|null | URL website faskes |
+
 ## `faqs`
+Daftar pertanyaan dan jawaban untuk menu FAQ.
+| Field Name      | Type        | Decsription  |
+| --------------- |:-----------:| ------------ |
+| content         | string      | Bagian jawaban dari FAQ item |
+| sequence_number | number      | Urutan FAQ item, dimulai dari angka 1 |
+| title           | string      | Bagian pertanyaan dari FAQ item |
+
+
 ## `statistics`
+Rekapitulasi kasus COVID-19 yang ditampilkan di Beranda.
+
+Representasinya berupa nested structure, yang lebih mudah digambarkan dengan JSON berikut:
+```json
+[
+    {
+        "jabar-dan-nasional": {
+            "aktif": {
+                "jabar": 60,
+                "nasional": 514
+            },
+            "meninggal": {
+                "jabar": 10,
+                "nasional": 48
+            },
+            "odp": {
+                "selesai": {
+                    "jabar": 1147,
+                    "nasional": null
+                },
+                "total": {
+                    "jabar": 2771,
+                    "nasional": null
+                }
+            },
+            "pdp": {
+                "selesai": {
+                    "jabar": 89,
+                    "nasional": null
+                },
+                "total": {
+                    "jabar": 466,
+                    "nasional": null
+                }
+            },
+            "sembuh": {
+                "jabar": 5,
+                "nasional": 29
+            },
+            "updated_at": 1585065911
+        }
+    }
+]
+```
+
 ## `surveys`
+Daftar survei yang ada pada menu Survei.
+| Field Name | Type        | Decsription  |
+| ---------- |:-----------:| ------------ |
+| title      | string      | Judul survei |
+| url        | string      | URL eksternal untuk mengisi survei |
+
 ## `videos`
+Daftar video yang ada pada bagian Video Terkini.
+| Field Name | Type   | Decsription |
+| ---------- |:------:| ------------|
+| sequence   | number | Urutan video di dalam list, dimulai dari angka 1 |
+| title      | string | Judul video |
+| url        | string | URL video   |
