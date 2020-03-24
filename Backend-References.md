@@ -48,8 +48,27 @@ Cloud Firestore merupakan NoSQL database, yang terdiri dari beberapa **collectio
 ]
 ```
 
+## Firestore Collection Structure
+[Firestore Collection Structure](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Firestore-Collection-Structure)
+
+
 # Firebase Cloud Storage
 
 Cloud Storage digunakan untuk menyimpan static file seperti gambar untuk banner dan berita. Cloud Storage dapat terdiri dari struktur folder yang menyimpan berbagai macam file. Semua file yang sifatnya publik mempunyai URL yang dapat disimpan di dalam Firestore.
 
 ![storage-sample](https://user-images.githubusercontent.com/4391973/77384037-fe87a780-6db6-11ea-9acb-9d1eff6a67f4.png)
+
+# Firebase Remote Config
+
+Remote Config dapat dianggap sebagai environment variable yang menentukan value sebuah parameter di dalam app. Nilai parameter pada Remote Config dapat diubah dari Firebase Console tanpa harus melakukan update app. Berikut adalah contoh parameter yang digunakan di dalam Pikobar
+
+```
+logistic_url: http://bit.ly/logistikcovid19
+world_info_url: https://coronavirus.thebaselab.com
+```
+
+# Google Analytics
+
+Analytics digunakan untuk memahami behavior user dan fitur yang paling sering diakses. Untuk setiap analytics event, terdapat jumlah event count dan jumlah unique user yang men-trigger event tersebut.
+
+[Analytics Events References](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Analytics-Events)
