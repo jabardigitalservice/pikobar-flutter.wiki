@@ -11,15 +11,15 @@ Aturan dasar dalam penamaan collection adalah:
 ## `articles`
 Berisi daftar Berita dari wilayah Jawa Barat.
 
-| Field Name    | Type          | Decsription  |
-| ------------- |:-------------:| -----|
-| backlink      | string | URL sumber berita yang digunakan saat melakukan share berita |
-| content      | string | Isi berita yang ditampilkan<br>Dapat mengandung tag HTML untuk keperluan formatting |
-| image      | string | URL gambar berita<br>Digunakan sebagai thumbnail di list berita, dan gambar full di detail berita |
-| news_channel      | string | Nama media eksternal yang menjadi sumber berita |
-| news_channel_icon      | string | URL icon media eksternal yang menjadi sumber berita |
+| Field Name        | Type      | Decsription  |
+| ----------------- |:---------:| ------------ |
+| backlink          | string    | URL sumber berita yang digunakan saat melakukan share berita |
+| content           | string    | Isi berita yang ditampilkan<br>Dapat mengandung tag HTML untuk keperluan formatting |
+| image             | string    | URL gambar berita<br>Digunakan sebagai thumbnail di list berita, dan gambar full di detail berita |
+| news_channel      | string    | Nama media eksternal yang menjadi sumber berita |
+| news_channel_icon | string    | URL icon media eksternal yang menjadi sumber berita |
 | published_at      | timestamp | Tanggal publikasi berita |
-| title      | string | Judul berita |
+| title             | string    | Judul berita |
 
 
 ## `articles_national`
