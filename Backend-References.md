@@ -42,16 +42,14 @@ Cloud Firestore merupakan NoSQL database, yang terdiri dari beberapa **collectio
             }
           ]
         }
-      },
-      {
-        "omzaaz901FZB1n7JXCf1": {
-          "is_push": false,
-          "published_at": 1584993600,
-          "title": "News Title 2",
-          "views": 0
-        }
       }
     ]
   }
 ]
 ```
+
+# Firebase Cloud Storage
+
+Cloud Storage digunakan untuk menyimpan static file seperti gambar untuk banner dan berita. Cloud Storage dapat terdiri dari struktur folder yang menyimpan berbagai macam file. Semua file yang sifatnya publik mempunyai URL yang dapat disimpan di dalam Firestore.
+
+![storage-sample](https://user-images.githubusercontent.com/4391973/77384037-fe87a780-6db6-11ea-9acb-9d1eff6a67f4.png)
