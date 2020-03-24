@@ -1,0 +1,1 @@
+WIP Firestore Collection Structure
