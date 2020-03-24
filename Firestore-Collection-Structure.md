@@ -1,4 +1,4 @@
-# Firestore Collection Structure
+# Overview
 
 Berikut adalah daftar Firestore collection yang digunakan oleh aplikasi Pikobar, beserta dengan struktur document untuk setiap collection.
 
@@ -8,6 +8,19 @@ Aturan dasar dalam penamaan collection adalah:
 3. Nama collection yang terdiri dari beberapa kata disambung menggunakan **underscore (`_`)**.
 
 # Collection References
+- [`articles`](#articles)
+- [`articles_national`](#articles_national)
+- [`articles_world`](#articles_world)
+- [`banners`](#banners)
+- [`broadcasts`](#broadcasts)
+- [`emergency_numbers`](#emergency_numbers)
+- [`faqs`](#faqs)
+- [`statistics`](#statistics)
+- [`surveys`](#surveys)
+- [`videos`](#videos)
+
+***
+
 ## `articles`
 Berisi daftar Berita dari wilayah Jawa Barat.
 
