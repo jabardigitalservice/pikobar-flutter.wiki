@@ -22,7 +22,7 @@ Aturan dasar dalam penamaan collection adalah:
 ***
 
 ## `articles`
-Berisi daftar Berita dari wilayah Jawa Barat.
+Berita dari wilayah Jawa Barat. Menggunakan [berita Humas Jabar].(http://humas.jabarprov.go.id/jabartanggap).
 
 | Field Name        | Type      | Decsription  |
 | ----------------- |:---------:| ------------ |
@@ -36,9 +36,31 @@ Berisi daftar Berita dari wilayah Jawa Barat.
 
 
 ## `articles_national`
+Berita nasional dari media berita online. Struktur document sama dengan [`articles`](#articles).
+
 ## `articles_world`
+Berita internasional dari media berita online. Struktur document sama dengan [`articles`](#articles).
+
 ## `banners`
+Banner yang ditampilkan di Beranda.
+
+| Field Name | Type        | Decsription  |
+| ---------- |:-----------:| ------------ |
+| action_url | null,string | URL eksternal yang akan dibuka saat banner di-tap |
+| sequence   | number      | Urutan sideshow banner, dimulai dari angka 1 |
+| title      | string      | Judul atau deskripsi banner |
+| url        | string      | URL gambar untuk banner |
+
 ## `broadcasts`
+Berisi daftar pesan yang ada pada menu Pesan
+
+| Field Name | Type        | Decsription  |
+| ---------- |:-----------:| ------------ |
+| backlink          | string    | URL pesan pada pikobar.jabarprob.go.id yang digunakan saat melakukan share pesan<br>Mempunyai format `https://pikobar.jabarprov.go.id/notifications/:notificationId` |
+| content           | string    | Isi pesan yang ditampilkan<br>Dapat mengandung tag HTML untuk keperluan formatting |
+| published_at      | timestamp | Tanggal publikasi pesan |
+| title             | string    | Judul pesan |
+
 ## `emergency_numbers`
 ## `faqs`
 ## `statistics`
