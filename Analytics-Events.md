@@ -19,9 +19,16 @@ Berikut adalah default event yang digunakan pada Pikobar Flutter, diurutkan berd
 | screen_view    | Selain screen yang di-track otomatis, ada beberapa screen name yang di-track manual menggunakan [setCurrentScreen()](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics#setCurrentScreen(android.app.Activity,%20java.lang.String,%20java.lang.String)), yaitu:<br>1. Home<br>2. Pesan<br>3. FAQ<br>4. Survei<br>5. Nomor Darurat<br>6. News |
 
 ## Custom Events
-[Referensi custom events untuk Android](https://firebase.google.com/docs/analytics/events?platform=android)
+[Dokumentasi Firebase tentang custom events](https://firebase.google.com/docs/analytics/events?platform=android)
 
-Berikut adalah custom event yang digunakan pada Pikobar Flutter, dikelompokkan berdasarkan kelompok fitur.
-| Event name     | Description |
-| -------------- | ----------- |
-|  |             |
+Custom event yang digunakan pada Pikobar Flutter dapat dilihat pada file [`Analytics.dart`](https://github.com/jabardigitalservice/pikobar-flutter/blob/master/lib/constants/Analytics.dart).
+
+Berikut adalah daftar custom event yang menggunakan parameter.
+| Event name                  | Parameter     |
+| -----------------------     | ------------- |
+| tapped_banner               | url: string   |
+| tapped_berita_detail        | title: string |
+| tapped_video                | title: string |
+| tapped_nomor_darurat_detail | title: string |
+| tapped_nomor_darurat_telp   | title: string |
+| tapped_nomor_darurat_web    | title: string |
