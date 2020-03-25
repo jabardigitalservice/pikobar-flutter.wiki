@@ -4,7 +4,7 @@ Pikobar menggunakan [Firebase](https://firebase.google.com/) sebagai backend. La
 - [Firebase Cloud Firestore](#firebase-cloud-firestore) untuk NoSQL database.
 - [Firebase Cloud Storage](#firebase-cloud-storage) untuk object storage.
 - [Firebase Remote Config](#firebase-remote-config) untuk menyimpan parameter dinamis seperti daftar URL eksternal.
-- [Firebase Cloud Messaging](https://firebase.google.com/docs/cloud-messaging) untuk layanan push notification.
+- [Firebase Cloud Messaging (FCM)](#firebase-cloud-messaging-fcm) untuk layanan push notification.
 - [Google Analytics](#google-analytics) untuk analytics, yang dapat diakses melalui Firebase console.
 
 # Firebase Cloud Firestore
@@ -63,6 +63,11 @@ Pikobar menggunakan [Firebase](https://firebase.google.com/) sebagai backend. La
 logistic_url: http://bit.ly/logistikcovid19
 world_info_url: https://coronavirus.thebaselab.com
 ```
+
+# Firebase Cloud Messaging (FCM)
+[Dokumentasi Firebase tentang FCM](https://firebase.google.com/docs/cloud-messaging)
+
+[Pikobar FCM References](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Firebase%20Cloud%20Messaging%20(Push%20Notification)%20References)
 
 # Google Analytics
 
