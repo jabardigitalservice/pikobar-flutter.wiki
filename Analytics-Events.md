@@ -1,10 +1,12 @@
 # Overview
 Berikut adalah daftar event yang digunakan di Pikobar Flutter. Events dapat dibagi menjadi dua:
-1. [Automatically collected events](https://support.google.com/firebase/answer/6317485)
-2. [Custom events](https://firebase.google.com/docs/analytics/events?platform=android) menggunakan method [logEvent()](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics#public-void-logevent-string-name,-bundle-params)
+1. [Automatically Collected Events](#Automatically-Collected-Events)
+2. [Custom Events](#Custom-Events) menggunakan method [logEvent()](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics#public-void-logevent-string-name,-bundle-params)
 
-## Automatically collected events
-Berikut adalah default event yang ada pada Pikobar Flutter, diurutkan berdasarkan abjad. Penamaan event name pada umumnya self-explanatory, sehingga tidak membutuhkan penjelasan lebih jauh.
+## Automatically Collected Events
+[Referensi Automatically collected events](https://support.google.com/firebase/answer/6317485)
+
+Berikut adalah default event yang digunakan pada Pikobar Flutter, diurutkan berdasarkan abjad. Penamaan event name pada umumnya self-explanatory, sehingga tidak membutuhkan penjelasan lebih jauh.
 
 | Event name     | Description |
 | -------------- | ----------- |
@@ -15,3 +17,11 @@ Berikut adalah default event yang ada pada Pikobar Flutter, diurutkan berdasarka
 | notification_dismiss<br>notification_foreground<br>notification_open<br>notification_receive | Event yang berhubungan dengan push notification |
 | os_update      |             |
 | screen_view    | Selain screen yang di-track otomatis, ada beberapa screen name yang di-track manual menggunakan [setCurrentScreen()](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics#setCurrentScreen(android.app.Activity,%20java.lang.String,%20java.lang.String)), yaitu:<br>1. Home<br>2. Pesan<br>3. FAQ<br>4. Survei<br>5. Nomor Darurat<br>6. News |
+
+## Custom Events
+[Referensi custom events untuk Android](https://firebase.google.com/docs/analytics/events?platform=android)
+
+Berikut adalah custom event yang digunakan pada Pikobar Flutter, dikelompokkan berdasarkan kelompok fitur.
+| Event name     | Description |
+| -------------- | ----------- |
+|  |             |
