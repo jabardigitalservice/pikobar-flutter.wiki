@@ -5,3 +5,5 @@ Wiki ini berisi dokumentasi teknis untuk repositori `pikobar-flutter`. Dokumenta
 ## Index
 - [Software Architecture](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Software-Architecture)
 - [Backend References](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Backend-References)
+  - [Firestore Collection Structure](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Firestore-Collection-Structure)
+  - [Analytics Events](https://github.com/jabardigitalservice/pikobar-flutter/wiki/Analytics-Events)
