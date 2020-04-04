@@ -15,6 +15,7 @@ Aturan dasar dalam penamaan collection adalah:
 - [`broadcasts`](#broadcasts)
 - [`emergency_numbers`](#emergency_numbers)
 - [`faqs`](#faqs)
+- [`infographics`](#infographics)
 - [`statistics`](#statistics)
 - [`surveys`](#surveys)
 - [`videos`](#videos)
@@ -80,6 +81,14 @@ Daftar pertanyaan dan jawaban untuk menu FAQ.
 | sequence_number | number      | Urutan FAQ item, dimulai dari angka 1 |
 | title           | string      | Bagian pertanyaan dari FAQ item |
 
+## `infographics`
+Daftar Infografis/Info Praktikal
+| Field Name   | Type      | Decsription  |
+| ------------ |:---------:| ------------ |
+| title        | string    | Judul infografis |
+| subtitle     | string    | Subtitle judul |
+| images       | string[ ] | Daftar image URL untuk infografis |
+| published_at | timestamp | Tanggal publikasi infografis |
 
 ## `statistics`
 Rekapitulasi kasus COVID-19 yang ditampilkan di Beranda.
